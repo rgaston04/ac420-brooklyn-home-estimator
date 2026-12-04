@@ -113,9 +113,7 @@ with sources:
     st.subheader("Data and course materials")
     st.write(
         "We used NYC Department of Finance property sales records from 2021–2025 for "
-        "one-, two-, and three-family homes across all five boroughs. The AC420 CAPM and "
-        "Fama–French regression examples and the valuation using comparables notebook "
-        "informed our modeling and benchmark."
+        "one-, two-, and three-family homes across all five boroughs."
     )
     st.markdown(f"[NYC Department of Finance citywide sales data]({SOURCE})")
 
