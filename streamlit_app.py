@@ -121,7 +121,7 @@ with sources:
 
     st.subheader("Software and libraries")
     st.write(
-        "We used Google Colab to prepare data and train the models, GitHub to host the source, "
+        "We used GitHub to host the source "
         "and Streamlit to build and deploy the app. Our Python code imports libraries listed "
         "in requirements.txt, including pandas for data and charts, scikit-learn for modeling "
         "and evaluation, joblib for saving and loading the model, and Streamlit for the interface."
