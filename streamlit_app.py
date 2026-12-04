@@ -68,6 +68,11 @@ with estimate:
         left, right = st.columns(2)
         left.metric("Estimated sale price", f"${price:,.0f}")
         right.metric("Historical comparable median", f"${median:,.0f}")
+        price_comparison = pd.DataFrame({
+            "Price measure": ["Estimated sale price", "Comparable-sales median"],
+            "Price (USD)": [price, median],
+        })
+        st.bar_chart(price_comparison, x="Price measure", y="Price (USD)")
         st.caption(f"Comparable sales use the same home type in {area_name} from 2021–2024.")
     st.caption(f"The selected model's average absolute error on {int(best['count']):,} held-out sales was ${best['mae']:,.0f}.")
 
@@ -105,11 +110,31 @@ with source_code:
         st.download_button("Download Colab notebook", nb_path.read_bytes(), file_name=nb_path.name)
 
 with sources:
-    st.markdown(f"[NYC Department of Finance, Citywide Annualized Calendar Sales Update]({SOURCE})")
-    st.write("We used 2021–2025 records for the Bronx, Brooklyn, Manhattan, Queens, and Staten Island. "
-             "The AC420 CAPM/Fama–French regression and comparables notebooks informed the analysis. "
-             "Python, pandas, scikit-learn, joblib, Google Colab, GitHub, and Streamlit support the workflow.")
-    st.write("OpenAI ChatGPT/Codex helped write and verify the data processing, models, and Streamlit app code.")
+    st.subheader("Data and course materials")
+    st.write(
+        "We used NYC Department of Finance property sales records from 2021–2025 for "
+        "one-, two-, and three-family homes across all five boroughs. The AC420 CAPM and "
+        "Fama–French regression examples and the valuation using comparables notebook "
+        "informed our modeling and benchmark."
+    )
+    st.markdown(f"[NYC Department of Finance citywide sales data]({SOURCE})")
+
+    st.subheader("Software and libraries")
+    st.write(
+        "We used Google Colab to prepare data and train the models, GitHub to host the source, "
+        "and Streamlit to build and deploy the app. Our Python code imports libraries listed "
+        "in requirements.txt, including pandas for data and charts, scikit-learn for modeling "
+        "and evaluation, joblib for saving and loading the model, and Streamlit for the interface."
+    )
+
+    st.subheader("AI assistance")
+    st.write(
+        "Google Gemini helped us organize the Streamlit tabs, refine how we filtered unusually "
+        "low recorded prices from the training data, and develop the bar chart that compares "
+        "the model's estimated sale price with the historical comparable-sales median. "
+        "OpenAI ChatGPT and Codex helped develop and verify the data preparation, regression "
+        "analysis, and Streamlit code."
+    )
 
 with help_tab:
     st.markdown("""
