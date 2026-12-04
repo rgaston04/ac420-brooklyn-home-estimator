@@ -1,0 +1,668 @@
+borough,neighborhood,home_type,median_price
+Bronx,BATHGATE,One-family,564000.0
+Bronx,BATHGATE,Three-family,868500.0
+Bronx,BATHGATE,Two-family,675000.0
+Bronx,BAYCHESTER,One-family,528250.0
+Bronx,BAYCHESTER,Three-family,790000.0
+Bronx,BAYCHESTER,Two-family,713250.0
+Bronx,BEDFORD PARK/NORWOOD,One-family,595000.0
+Bronx,BEDFORD PARK/NORWOOD,Three-family,830000.0
+Bronx,BEDFORD PARK/NORWOOD,Two-family,794500.0
+Bronx,BELMONT,One-family,1600000.0
+Bronx,BELMONT,Three-family,861198.5
+Bronx,BELMONT,Two-family,667500.0
+Bronx,BRONX PARK,Two-family,800000.0
+Bronx,BRONXDALE,One-family,515000.0
+Bronx,BRONXDALE,Three-family,829800.0
+Bronx,BRONXDALE,Two-family,687000.0
+Bronx,CASTLE HILL/UNIONPORT,One-family,610000.0
+Bronx,CASTLE HILL/UNIONPORT,Three-family,875000.0
+Bronx,CASTLE HILL/UNIONPORT,Two-family,697000.0
+Bronx,CITY ISLAND,One-family,577500.0
+Bronx,CITY ISLAND,Three-family,875000.0
+Bronx,CITY ISLAND,Two-family,734000.0
+Bronx,CITY ISLAND-PELHAM STRIP,One-family,1162000.0
+Bronx,COUNTRY CLUB,One-family,645000.0
+Bronx,COUNTRY CLUB,Three-family,999000.0
+Bronx,COUNTRY CLUB,Two-family,857500.0
+Bronx,CROTONA PARK,One-family,635000.0
+Bronx,CROTONA PARK,Three-family,850000.0
+Bronx,CROTONA PARK,Two-family,655000.0
+Bronx,EAST TREMONT,One-family,540500.0
+Bronx,EAST TREMONT,Three-family,875000.0
+Bronx,EAST TREMONT,Two-family,700000.0
+Bronx,FIELDSTON,One-family,1750000.0
+Bronx,FIELDSTON,Two-family,835000.0
+Bronx,FORDHAM,One-family,552500.0
+Bronx,FORDHAM,Three-family,862500.0
+Bronx,FORDHAM,Two-family,622500.0
+Bronx,HIGHBRIDGE/MORRIS HEIGHTS,One-family,554000.0
+Bronx,HIGHBRIDGE/MORRIS HEIGHTS,Three-family,835000.0
+Bronx,HIGHBRIDGE/MORRIS HEIGHTS,Two-family,730000.0
+Bronx,HUNTS POINT,One-family,555000.0
+Bronx,HUNTS POINT,Three-family,621800.0
+Bronx,HUNTS POINT,Two-family,475000.0
+Bronx,KINGSBRIDGE HTS/UNIV HTS,One-family,627500.0
+Bronx,KINGSBRIDGE HTS/UNIV HTS,Three-family,850000.0
+Bronx,KINGSBRIDGE HTS/UNIV HTS,Two-family,685000.0
+Bronx,KINGSBRIDGE/JEROME PARK,One-family,710000.0
+Bronx,KINGSBRIDGE/JEROME PARK,Three-family,950000.0
+Bronx,KINGSBRIDGE/JEROME PARK,Two-family,880000.0
+Bronx,MELROSE/CONCOURSE,One-family,525000.0
+Bronx,MELROSE/CONCOURSE,Three-family,800000.0
+Bronx,MELROSE/CONCOURSE,Two-family,665000.0
+Bronx,MORRIS PARK/VAN NEST,One-family,645000.0
+Bronx,MORRIS PARK/VAN NEST,Three-family,850000.0
+Bronx,MORRIS PARK/VAN NEST,Two-family,750000.0
+Bronx,MORRISANIA/LONGWOOD,One-family,480000.0
+Bronx,MORRISANIA/LONGWOOD,Three-family,822000.0
+Bronx,MORRISANIA/LONGWOOD,Two-family,702000.0
+Bronx,MOTT HAVEN/PORT MORRIS,One-family,658000.0
+Bronx,MOTT HAVEN/PORT MORRIS,Three-family,900000.0
+Bronx,MOTT HAVEN/PORT MORRIS,Two-family,820000.0
+Bronx,MOUNT HOPE/MOUNT EDEN,One-family,665000.0
+Bronx,MOUNT HOPE/MOUNT EDEN,Three-family,955000.0
+Bronx,MOUNT HOPE/MOUNT EDEN,Two-family,850000.0
+Bronx,PARKCHESTER,One-family,605000.0
+Bronx,PARKCHESTER,Three-family,822500.0
+Bronx,PARKCHESTER,Two-family,660000.0
+Bronx,PELHAM GARDENS,One-family,663000.0
+Bronx,PELHAM GARDENS,Three-family,979750.0
+Bronx,PELHAM GARDENS,Two-family,800000.0
+Bronx,PELHAM PARKWAY NORTH,One-family,664000.0
+Bronx,PELHAM PARKWAY NORTH,Three-family,965000.0
+Bronx,PELHAM PARKWAY NORTH,Two-family,746000.0
+Bronx,PELHAM PARKWAY SOUTH,One-family,667500.0
+Bronx,PELHAM PARKWAY SOUTH,Three-family,930000.0
+Bronx,PELHAM PARKWAY SOUTH,Two-family,782500.0
+Bronx,RIVERDALE,One-family,991000.0
+Bronx,RIVERDALE,Three-family,1160000.0
+Bronx,RIVERDALE,Two-family,910000.0
+Bronx,SCHUYLERVILLE/PELHAM BAY,One-family,619500.0
+Bronx,SCHUYLERVILLE/PELHAM BAY,Three-family,944000.0
+Bronx,SCHUYLERVILLE/PELHAM BAY,Two-family,790000.0
+Bronx,SOUNDVIEW,One-family,507500.0
+Bronx,SOUNDVIEW,Three-family,840000.0
+Bronx,SOUNDVIEW,Two-family,705000.0
+Bronx,THROGS NECK,One-family,585000.0
+Bronx,THROGS NECK,Three-family,975000.0
+Bronx,THROGS NECK,Two-family,740000.0
+Bronx,WAKEFIELD,One-family,533000.0
+Bronx,WAKEFIELD,Three-family,750000.0
+Bronx,WAKEFIELD,Two-family,645000.0
+Bronx,WESTCHESTER,One-family,577500.0
+Bronx,WESTCHESTER,Three-family,930000.0
+Bronx,WESTCHESTER,Two-family,762000.0
+Bronx,WILLIAMSBRIDGE,One-family,529000.0
+Bronx,WILLIAMSBRIDGE,Three-family,845000.0
+Bronx,WILLIAMSBRIDGE,Two-family,689500.0
+Bronx,WOODLAWN,One-family,639500.0
+Bronx,WOODLAWN,Three-family,950000.0
+Bronx,WOODLAWN,Two-family,805000.0
+Brooklyn,BATH BEACH,One-family,900000.0
+Brooklyn,BATH BEACH,Three-family,1600000.0
+Brooklyn,BATH BEACH,Two-family,1137500.0
+Brooklyn,BAY RIDGE,One-family,1200000.0
+Brooklyn,BAY RIDGE,Three-family,1400000.0
+Brooklyn,BAY RIDGE,Two-family,1305000.0
+Brooklyn,BEDFORD STUYVESANT,One-family,1500000.0
+Brooklyn,BEDFORD STUYVESANT,Three-family,1500000.0
+Brooklyn,BEDFORD STUYVESANT,Two-family,1418975.0
+Brooklyn,BENSONHURST,One-family,995500.0
+Brooklyn,BENSONHURST,Three-family,1450000.0
+Brooklyn,BENSONHURST,Two-family,1280000.0
+Brooklyn,BERGEN BEACH,One-family,787944.5
+Brooklyn,BERGEN BEACH,Three-family,999950.0
+Brooklyn,BERGEN BEACH,Two-family,950000.0
+Brooklyn,BOERUM HILL,One-family,3700000.0
+Brooklyn,BOERUM HILL,Three-family,2692500.0
+Brooklyn,BOERUM HILL,Two-family,3150000.0
+Brooklyn,BOROUGH PARK,One-family,1200000.0
+Brooklyn,BOROUGH PARK,Three-family,1800000.0
+Brooklyn,BOROUGH PARK,Two-family,1460000.0
+Brooklyn,BRIGHTON BEACH,One-family,500000.0
+Brooklyn,BRIGHTON BEACH,Three-family,950000.0
+Brooklyn,BRIGHTON BEACH,Two-family,860000.0
+Brooklyn,BROOKLYN HEIGHTS,One-family,6437500.0
+Brooklyn,BROOKLYN HEIGHTS,Three-family,5174999.5
+Brooklyn,BROOKLYN HEIGHTS,Two-family,6000000.0
+Brooklyn,BROWNSVILLE,One-family,540000.0
+Brooklyn,BROWNSVILLE,Three-family,897500.0
+Brooklyn,BROWNSVILLE,Two-family,737500.0
+Brooklyn,BUSH TERMINAL,One-family,1130650.0
+Brooklyn,BUSH TERMINAL,Three-family,425250.0
+Brooklyn,BUSH TERMINAL,Two-family,902500.0
+Brooklyn,BUSHWICK,One-family,1175000.0
+Brooklyn,BUSHWICK,Three-family,1200000.0
+Brooklyn,BUSHWICK,Two-family,1150000.0
+Brooklyn,CANARSIE,One-family,607262.5
+Brooklyn,CANARSIE,Three-family,850000.0
+Brooklyn,CANARSIE,Two-family,750000.0
+Brooklyn,CARROLL GARDENS,One-family,4550000.0
+Brooklyn,CARROLL GARDENS,Three-family,2850000.0
+Brooklyn,CARROLL GARDENS,Two-family,2945000.0
+Brooklyn,CLINTON HILL,One-family,3237500.0
+Brooklyn,CLINTON HILL,Three-family,2375000.0
+Brooklyn,CLINTON HILL,Two-family,2460000.0
+Brooklyn,COBBLE HILL,One-family,5100000.0
+Brooklyn,COBBLE HILL,Three-family,3656500.0
+Brooklyn,COBBLE HILL,Two-family,4900000.0
+Brooklyn,COBBLE HILL-WEST,One-family,3485480.5
+Brooklyn,COBBLE HILL-WEST,Three-family,2125000.0
+Brooklyn,COBBLE HILL-WEST,Two-family,1400000.0
+Brooklyn,CONEY ISLAND,One-family,595000.0
+Brooklyn,CONEY ISLAND,Three-family,1039950.0
+Brooklyn,CONEY ISLAND,Two-family,775000.0
+Brooklyn,CROWN HEIGHTS,One-family,1402500.0
+Brooklyn,CROWN HEIGHTS,Three-family,1300000.0
+Brooklyn,CROWN HEIGHTS,Two-family,1300000.0
+Brooklyn,CYPRESS HILLS,One-family,685000.0
+Brooklyn,CYPRESS HILLS,Three-family,918000.0
+Brooklyn,CYPRESS HILLS,Two-family,797000.0
+Brooklyn,DOWNTOWN-FULTON FERRY,One-family,4355000.0
+Brooklyn,DOWNTOWN-FULTON FERRY,Three-family,1529500.0
+Brooklyn,DOWNTOWN-FULTON FERRY,Two-family,2550000.0
+Brooklyn,DOWNTOWN-FULTON MALL,One-family,5240000.0
+Brooklyn,DOWNTOWN-FULTON MALL,Two-family,4025000.0
+Brooklyn,DOWNTOWN-METROTECH,One-family,2752000.0
+Brooklyn,DOWNTOWN-METROTECH,Three-family,2700000.0
+Brooklyn,DYKER HEIGHTS,One-family,1020000.0
+Brooklyn,DYKER HEIGHTS,Three-family,1600000.0
+Brooklyn,DYKER HEIGHTS,Two-family,1380000.0
+Brooklyn,EAST NEW YORK,One-family,560000.0
+Brooklyn,EAST NEW YORK,Three-family,795000.0
+Brooklyn,EAST NEW YORK,Two-family,735000.0
+Brooklyn,FLATBUSH-CENTRAL,One-family,1550000.0
+Brooklyn,FLATBUSH-CENTRAL,Three-family,957500.0
+Brooklyn,FLATBUSH-CENTRAL,Two-family,1050000.0
+Brooklyn,FLATBUSH-EAST,One-family,660000.0
+Brooklyn,FLATBUSH-EAST,Three-family,850000.0
+Brooklyn,FLATBUSH-EAST,Two-family,750000.0
+Brooklyn,FLATBUSH-LEFFERTS GARDEN,One-family,1975000.0
+Brooklyn,FLATBUSH-LEFFERTS GARDEN,Three-family,1450000.0
+Brooklyn,FLATBUSH-LEFFERTS GARDEN,Two-family,1398067.0
+Brooklyn,FLATBUSH-NORTH,One-family,700000.0
+Brooklyn,FLATBUSH-NORTH,Three-family,825000.0
+Brooklyn,FLATBUSH-NORTH,Two-family,795000.0
+Brooklyn,FLATLANDS,One-family,665000.0
+Brooklyn,FLATLANDS,Three-family,962500.0
+Brooklyn,FLATLANDS,Two-family,750000.0
+Brooklyn,FORT GREENE,One-family,3750000.0
+Brooklyn,FORT GREENE,Three-family,2156662.5
+Brooklyn,FORT GREENE,Two-family,3105000.0
+Brooklyn,GERRITSEN BEACH,One-family,600000.0
+Brooklyn,GERRITSEN BEACH,Three-family,335005.0
+Brooklyn,GERRITSEN BEACH,Two-family,735000.0
+Brooklyn,GOWANUS,One-family,2025000.0
+Brooklyn,GOWANUS,Three-family,1830000.0
+Brooklyn,GOWANUS,Two-family,1900000.0
+Brooklyn,GRAVESEND,One-family,880000.0
+Brooklyn,GRAVESEND,Three-family,1448000.0
+Brooklyn,GRAVESEND,Two-family,1050000.0
+Brooklyn,GREENPOINT,One-family,1715000.0
+Brooklyn,GREENPOINT,Three-family,2015000.0
+Brooklyn,GREENPOINT,Two-family,1893750.0
+Brooklyn,KENSINGTON,One-family,1300000.0
+Brooklyn,KENSINGTON,Three-family,1537500.0
+Brooklyn,KENSINGTON,Two-family,1428000.0
+Brooklyn,MADISON,One-family,980000.0
+Brooklyn,MADISON,Three-family,1500000.0
+Brooklyn,MADISON,Two-family,1125000.0
+Brooklyn,MANHATTAN BEACH,One-family,1667500.0
+Brooklyn,MANHATTAN BEACH,Three-family,2105000.0
+Brooklyn,MANHATTAN BEACH,Two-family,1387000.0
+Brooklyn,MARINE PARK,One-family,750000.0
+Brooklyn,MARINE PARK,Three-family,910000.0
+Brooklyn,MARINE PARK,Two-family,835000.0
+Brooklyn,MIDWOOD,One-family,1200000.0
+Brooklyn,MIDWOOD,Three-family,1400000.0
+Brooklyn,MIDWOOD,Two-family,1250000.0
+Brooklyn,MILL BASIN,One-family,975000.0
+Brooklyn,MILL BASIN,Three-family,615000.0
+Brooklyn,MILL BASIN,Two-family,985000.0
+Brooklyn,NAVY YARD,One-family,2370000.0
+Brooklyn,NAVY YARD,Three-family,1150000.0
+Brooklyn,NAVY YARD,Two-family,1450000.0
+Brooklyn,OCEAN HILL,One-family,660000.0
+Brooklyn,OCEAN HILL,Three-family,988000.0
+Brooklyn,OCEAN HILL,Two-family,985000.0
+Brooklyn,OCEAN PARKWAY-NORTH,One-family,1380000.0
+Brooklyn,OCEAN PARKWAY-NORTH,Three-family,1652500.0
+Brooklyn,OCEAN PARKWAY-NORTH,Two-family,1625000.0
+Brooklyn,OCEAN PARKWAY-SOUTH,One-family,2200000.0
+Brooklyn,OCEAN PARKWAY-SOUTH,Three-family,1266500.0
+Brooklyn,OCEAN PARKWAY-SOUTH,Two-family,1200000.0
+Brooklyn,OLD MILL BASIN,One-family,635000.0
+Brooklyn,OLD MILL BASIN,Three-family,975000.0
+Brooklyn,OLD MILL BASIN,Two-family,757500.0
+Brooklyn,PARK SLOPE,One-family,4372500.0
+Brooklyn,PARK SLOPE,Three-family,2900000.0
+Brooklyn,PARK SLOPE,Two-family,3595000.0
+Brooklyn,PARK SLOPE SOUTH,One-family,1850000.0
+Brooklyn,PARK SLOPE SOUTH,Three-family,2009000.0
+Brooklyn,PARK SLOPE SOUTH,Two-family,2425000.0
+Brooklyn,PROSPECT HEIGHTS,One-family,2824500.0
+Brooklyn,PROSPECT HEIGHTS,Three-family,2590250.0
+Brooklyn,PROSPECT HEIGHTS,Two-family,3162500.0
+Brooklyn,RED HOOK,One-family,2532500.0
+Brooklyn,RED HOOK,Three-family,1350000.0
+Brooklyn,RED HOOK,Two-family,1582500.0
+Brooklyn,SEAGATE,One-family,710000.0
+Brooklyn,SEAGATE,Three-family,924750.0
+Brooklyn,SEAGATE,Two-family,730000.0
+Brooklyn,SHEEPSHEAD BAY,One-family,789000.0
+Brooklyn,SHEEPSHEAD BAY,Three-family,1220000.0
+Brooklyn,SHEEPSHEAD BAY,Two-family,975000.0
+Brooklyn,SPRING CREEK,One-family,547180.0
+Brooklyn,SPRING CREEK,Two-family,691631.0
+Brooklyn,SUNSET PARK,One-family,1262393.5
+Brooklyn,SUNSET PARK,Three-family,1400000.0
+Brooklyn,SUNSET PARK,Two-family,1350000.0
+Brooklyn,WILLIAMSBURG-CENTRAL,One-family,999000.0
+Brooklyn,WILLIAMSBURG-CENTRAL,Three-family,1500000.0
+Brooklyn,WILLIAMSBURG-CENTRAL,Two-family,1287500.0
+Brooklyn,WILLIAMSBURG-EAST,One-family,1600000.0
+Brooklyn,WILLIAMSBURG-EAST,Three-family,2000000.0
+Brooklyn,WILLIAMSBURG-EAST,Two-family,1842500.0
+Brooklyn,WILLIAMSBURG-NORTH,One-family,3300000.0
+Brooklyn,WILLIAMSBURG-NORTH,Three-family,2657500.0
+Brooklyn,WILLIAMSBURG-NORTH,Two-family,2535000.0
+Brooklyn,WILLIAMSBURG-SOUTH,One-family,2075000.0
+Brooklyn,WILLIAMSBURG-SOUTH,Three-family,2512500.0
+Brooklyn,WILLIAMSBURG-SOUTH,Two-family,2050000.0
+Brooklyn,WINDSOR TERRACE,One-family,1722500.0
+Brooklyn,WINDSOR TERRACE,Three-family,2312500.0
+Brooklyn,WINDSOR TERRACE,Two-family,1997500.0
+Brooklyn,WYCKOFF HEIGHTS,One-family,1117500.0
+Brooklyn,WYCKOFF HEIGHTS,Three-family,1280000.0
+Brooklyn,WYCKOFF HEIGHTS,Two-family,1182500.0
+Manhattan,ALPHABET CITY,One-family,1392000.0
+Manhattan,ALPHABET CITY,Three-family,2000000.0
+Manhattan,ALPHABET CITY,Two-family,2999999.0
+Manhattan,CHELSEA,One-family,6995000.0
+Manhattan,CHELSEA,Three-family,5350000.0
+Manhattan,CHELSEA,Two-family,5809656.0
+Manhattan,CLINTON,One-family,3300000.0
+Manhattan,CLINTON,Two-family,3457500.0
+Manhattan,EAST VILLAGE,One-family,6500000.0
+Manhattan,EAST VILLAGE,Three-family,3650000.0
+Manhattan,EAST VILLAGE,Two-family,5425000.0
+Manhattan,GRAMERCY,One-family,4750000.0
+Manhattan,GRAMERCY,Three-family,4500000.0
+Manhattan,GRAMERCY,Two-family,7900000.0
+Manhattan,GREENWICH VILLAGE-CENTRAL,One-family,17125000.0
+Manhattan,GREENWICH VILLAGE-CENTRAL,Three-family,9300000.0
+Manhattan,GREENWICH VILLAGE-CENTRAL,Two-family,7600000.0
+Manhattan,GREENWICH VILLAGE-WEST,One-family,9485000.0
+Manhattan,GREENWICH VILLAGE-WEST,Three-family,7950000.0
+Manhattan,GREENWICH VILLAGE-WEST,Two-family,7452021.0
+Manhattan,HARLEM-CENTRAL,One-family,2257500.0
+Manhattan,HARLEM-CENTRAL,Three-family,1962500.0
+Manhattan,HARLEM-CENTRAL,Two-family,2387500.0
+Manhattan,HARLEM-EAST,One-family,2500000.0
+Manhattan,HARLEM-EAST,Three-family,1875000.0
+Manhattan,HARLEM-EAST,Two-family,1061581.0
+Manhattan,HARLEM-UPPER,One-family,1330000.0
+Manhattan,HARLEM-UPPER,Three-family,1539374.0
+Manhattan,HARLEM-UPPER,Two-family,1800000.0
+Manhattan,INWOOD,One-family,841250.0
+Manhattan,INWOOD,Three-family,1372500.0
+Manhattan,INWOOD,Two-family,998000.0
+Manhattan,KIPS BAY,One-family,5486000.0
+Manhattan,KIPS BAY,Two-family,3445325.0
+Manhattan,LITTLE ITALY,One-family,6725000.0
+Manhattan,LITTLE ITALY,Two-family,3150000.0
+Manhattan,LOWER EAST SIDE,One-family,6249500.0
+Manhattan,LOWER EAST SIDE,Two-family,4890000.0
+Manhattan,MANHATTAN VALLEY,One-family,3693125.0
+Manhattan,MANHATTAN VALLEY,Three-family,2890000.0
+Manhattan,MANHATTAN VALLEY,Two-family,3693750.0
+Manhattan,MIDTOWN EAST,One-family,5400000.0
+Manhattan,MIDTOWN EAST,Three-family,4675000.0
+Manhattan,MIDTOWN EAST,Two-family,5362500.0
+Manhattan,MIDTOWN WEST,Two-family,3500000.0
+Manhattan,MURRAY HILL,One-family,4200000.0
+Manhattan,MURRAY HILL,Three-family,3937500.0
+Manhattan,MURRAY HILL,Two-family,3400000.0
+Manhattan,SOHO,One-family,11800000.0
+Manhattan,SOHO,Three-family,6700000.0
+Manhattan,SOHO,Two-family,5800000.0
+Manhattan,SOUTHBRIDGE,One-family,3500000.0
+Manhattan,TRIBECA,One-family,7095000.0
+Manhattan,TRIBECA,Two-family,5497500.0
+Manhattan,UPPER EAST SIDE (59-79),One-family,8875000.0
+Manhattan,UPPER EAST SIDE (59-79),Three-family,7825000.0
+Manhattan,UPPER EAST SIDE (59-79),Two-family,7250000.0
+Manhattan,UPPER EAST SIDE (79-96),One-family,6950000.0
+Manhattan,UPPER EAST SIDE (79-96),Three-family,8200000.0
+Manhattan,UPPER EAST SIDE (79-96),Two-family,8150000.0
+Manhattan,UPPER WEST SIDE (59-79),One-family,9995000.0
+Manhattan,UPPER WEST SIDE (59-79),Three-family,3820000.0
+Manhattan,UPPER WEST SIDE (59-79),Two-family,6325000.0
+Manhattan,UPPER WEST SIDE (79-96),One-family,6700000.0
+Manhattan,UPPER WEST SIDE (79-96),Three-family,5687500.0
+Manhattan,UPPER WEST SIDE (79-96),Two-family,5500000.0
+Manhattan,UPPER WEST SIDE (96-116),One-family,10525000.0
+Manhattan,UPPER WEST SIDE (96-116),Two-family,7300000.0
+Manhattan,WASHINGTON HEIGHTS LOWER,One-family,2500000.0
+Manhattan,WASHINGTON HEIGHTS LOWER,Three-family,1155000.0
+Manhattan,WASHINGTON HEIGHTS LOWER,Two-family,1553500.0
+Manhattan,WASHINGTON HEIGHTS UPPER,One-family,1100000.0
+Manhattan,WASHINGTON HEIGHTS UPPER,Three-family,830000.0
+Manhattan,WASHINGTON HEIGHTS UPPER,Two-family,975000.0
+Queens,AIRPORT LA GUARDIA,One-family,820000.0
+Queens,AIRPORT LA GUARDIA,Three-family,1200000.0
+Queens,AIRPORT LA GUARDIA,Two-family,805000.0
+Queens,ARVERNE,One-family,452000.0
+Queens,ARVERNE,Three-family,680000.0
+Queens,ARVERNE,Two-family,699499.5
+Queens,ASTORIA,One-family,1050000.0
+Queens,ASTORIA,Three-family,1372500.0
+Queens,ASTORIA,Two-family,1235000.0
+Queens,BAYSIDE,One-family,970000.0
+Queens,BAYSIDE,Three-family,1412500.0
+Queens,BAYSIDE,Two-family,1335000.0
+Queens,BEECHHURST,One-family,999999.0
+Queens,BEECHHURST,Two-family,1210000.0
+Queens,BELLE HARBOR,One-family,950000.0
+Queens,BELLE HARBOR,Three-family,999000.0
+Queens,BELLE HARBOR,Two-family,998000.0
+Queens,BELLEROSE,One-family,705000.0
+Queens,BELLEROSE,Three-family,996500.0
+Queens,BELLEROSE,Two-family,785000.0
+Queens,BRIARWOOD,One-family,788000.0
+Queens,BRIARWOOD,Three-family,1027500.0
+Queens,BRIARWOOD,Two-family,977750.0
+Queens,BROAD CHANNEL,One-family,465000.0
+Queens,BROAD CHANNEL,Two-family,520000.0
+Queens,CAMBRIA HEIGHTS,One-family,600000.0
+Queens,CAMBRIA HEIGHTS,Three-family,510000.0
+Queens,CAMBRIA HEIGHTS,Two-family,700000.0
+Queens,COLLEGE POINT,One-family,800000.0
+Queens,COLLEGE POINT,Three-family,1160000.0
+Queens,COLLEGE POINT,Two-family,985000.0
+Queens,CORONA,One-family,800000.0
+Queens,CORONA,Three-family,1222000.0
+Queens,CORONA,Two-family,990000.0
+Queens,DOUGLASTON,One-family,1012500.0
+Queens,DOUGLASTON,Three-family,960000.0
+Queens,DOUGLASTON,Two-family,1310000.0
+Queens,EAST ELMHURST,One-family,750000.0
+Queens,EAST ELMHURST,Three-family,1165000.0
+Queens,EAST ELMHURST,Two-family,932500.0
+Queens,ELMHURST,One-family,848500.0
+Queens,ELMHURST,Three-family,1370000.0
+Queens,ELMHURST,Two-family,995000.0
+Queens,FAR ROCKAWAY,One-family,630000.0
+Queens,FAR ROCKAWAY,Three-family,773500.0
+Queens,FAR ROCKAWAY,Two-family,650000.0
+Queens,FLORAL PARK,One-family,755000.0
+Queens,FLORAL PARK,Three-family,940000.0
+Queens,FLORAL PARK,Two-family,925000.0
+Queens,FLUSHING MEADOW PARK,Three-family,1572000.0
+Queens,FLUSHING-NORTH,One-family,980000.0
+Queens,FLUSHING-NORTH,Three-family,1550000.0
+Queens,FLUSHING-NORTH,Two-family,1250000.0
+Queens,FLUSHING-SOUTH,One-family,875000.0
+Queens,FLUSHING-SOUTH,Three-family,1290000.0
+Queens,FLUSHING-SOUTH,Two-family,1050000.0
+Queens,FOREST HILLS,One-family,1250000.0
+Queens,FOREST HILLS,Three-family,1185000.0
+Queens,FOREST HILLS,Two-family,1133000.0
+Queens,FRESH MEADOWS,One-family,990000.0
+Queens,FRESH MEADOWS,Three-family,1360000.0
+Queens,FRESH MEADOWS,Two-family,1100000.0
+Queens,GLEN OAKS,One-family,749000.0
+Queens,GLEN OAKS,Three-family,995000.0
+Queens,GLEN OAKS,Two-family,990000.0
+Queens,GLENDALE,One-family,765000.0
+Queens,GLENDALE,Three-family,1014034.0
+Queens,GLENDALE,Two-family,875000.0
+Queens,HAMMELS,One-family,593500.0
+Queens,HAMMELS,Three-family,911198.0
+Queens,HAMMELS,Two-family,720000.0
+Queens,HILLCREST,One-family,745000.0
+Queens,HILLCREST,Three-family,1280000.0
+Queens,HILLCREST,Two-family,855000.0
+Queens,HOLLIS,One-family,660000.0
+Queens,HOLLIS,Three-family,992500.0
+Queens,HOLLIS,Two-family,775000.0
+Queens,HOLLIS HILLS,One-family,1075000.0
+Queens,HOLLIS HILLS,Two-family,1064100.0
+Queens,HOLLISWOOD,One-family,1100000.0
+Queens,HOLLISWOOD,Three-family,577500.0
+Queens,HOLLISWOOD,Two-family,1013750.0
+Queens,HOWARD BEACH,One-family,801000.0
+Queens,HOWARD BEACH,Three-family,880000.0
+Queens,HOWARD BEACH,Two-family,910000.0
+Queens,JACKSON HEIGHTS,One-family,870000.0
+Queens,JACKSON HEIGHTS,Three-family,1250000.0
+Queens,JACKSON HEIGHTS,Two-family,960000.0
+Queens,JAMAICA,One-family,697500.0
+Queens,JAMAICA,Three-family,1150000.0
+Queens,JAMAICA,Two-family,860000.0
+Queens,JAMAICA BAY,One-family,477500.0
+Queens,JAMAICA BAY,Two-family,685000.0
+Queens,JAMAICA ESTATES,One-family,1257500.0
+Queens,JAMAICA ESTATES,Two-family,1095000.0
+Queens,JAMAICA HILLS,One-family,822500.0
+Queens,JAMAICA HILLS,Three-family,1175650.5
+Queens,JAMAICA HILLS,Two-family,965000.0
+Queens,KEW GARDENS,One-family,998000.0
+Queens,KEW GARDENS,Three-family,1255000.0
+Queens,KEW GARDENS,Two-family,860000.0
+Queens,LAURELTON,One-family,605000.0
+Queens,LAURELTON,Three-family,812500.0
+Queens,LAURELTON,Two-family,713499.5
+Queens,LITTLE NECK,One-family,984000.0
+Queens,LITTLE NECK,Three-family,1260000.0
+Queens,LITTLE NECK,Two-family,1350000.0
+Queens,LONG ISLAND CITY,One-family,950000.0
+Queens,LONG ISLAND CITY,Three-family,1380000.0
+Queens,LONG ISLAND CITY,Two-family,1300000.0
+Queens,MASPETH,One-family,769000.0
+Queens,MASPETH,Three-family,1100000.0
+Queens,MASPETH,Two-family,930000.0
+Queens,MIDDLE VILLAGE,One-family,805000.0
+Queens,MIDDLE VILLAGE,Three-family,1250000.0
+Queens,MIDDLE VILLAGE,Two-family,926450.0
+Queens,NEPONSIT,One-family,1100000.0
+Queens,NEPONSIT,Three-family,999999.0
+Queens,NEPONSIT,Two-family,975000.0
+Queens,OAKLAND GARDENS,One-family,980000.0
+Queens,OAKLAND GARDENS,Three-family,1419000.0
+Queens,OAKLAND GARDENS,Two-family,1329000.0
+Queens,OZONE PARK,One-family,655000.0
+Queens,OZONE PARK,Three-family,950000.0
+Queens,OZONE PARK,Two-family,800000.0
+Queens,QUEENS VILLAGE,One-family,650000.0
+Queens,QUEENS VILLAGE,Three-family,820000.0
+Queens,QUEENS VILLAGE,Two-family,750000.0
+Queens,REGO PARK,One-family,905000.0
+Queens,REGO PARK,Three-family,1156948.0
+Queens,REGO PARK,Two-family,950000.0
+Queens,RICHMOND HILL,One-family,650000.0
+Queens,RICHMOND HILL,Three-family,932500.0
+Queens,RICHMOND HILL,Two-family,818925.0
+Queens,RIDGEWOOD,One-family,862500.0
+Queens,RIDGEWOOD,Three-family,1150000.0
+Queens,RIDGEWOOD,Two-family,1050000.0
+Queens,ROCKAWAY PARK,One-family,660000.0
+Queens,ROCKAWAY PARK,Three-family,908500.0
+Queens,ROCKAWAY PARK,Two-family,840000.0
+Queens,ROSEDALE,One-family,605000.0
+Queens,ROSEDALE,Three-family,816000.0
+Queens,ROSEDALE,Two-family,840000.0
+Queens,SO. JAMAICA-BAISLEY PARK,One-family,550000.0
+Queens,SO. JAMAICA-BAISLEY PARK,Three-family,550000.0
+Queens,SO. JAMAICA-BAISLEY PARK,Two-family,755000.0
+Queens,SOUTH JAMAICA,One-family,558000.0
+Queens,SOUTH JAMAICA,Three-family,785000.0
+Queens,SOUTH JAMAICA,Two-family,758617.0
+Queens,SOUTH OZONE PARK,One-family,625000.0
+Queens,SOUTH OZONE PARK,Three-family,806050.0
+Queens,SOUTH OZONE PARK,Two-family,790000.0
+Queens,SPRINGFIELD GARDENS,One-family,575000.0
+Queens,SPRINGFIELD GARDENS,Three-family,842500.0
+Queens,SPRINGFIELD GARDENS,Two-family,790000.0
+Queens,ST. ALBANS,One-family,595000.0
+Queens,ST. ALBANS,Three-family,850000.0
+Queens,ST. ALBANS,Two-family,700000.0
+Queens,SUNNYSIDE,One-family,1030000.0
+Queens,SUNNYSIDE,Three-family,1307500.0
+Queens,SUNNYSIDE,Two-family,1212500.0
+Queens,WHITESTONE,One-family,980000.0
+Queens,WHITESTONE,Three-family,1350000.0
+Queens,WHITESTONE,Two-family,1275000.0
+Queens,WOODHAVEN,One-family,648500.0
+Queens,WOODHAVEN,Three-family,960000.0
+Queens,WOODHAVEN,Two-family,845000.0
+Queens,WOODSIDE,One-family,878000.0
+Queens,WOODSIDE,Three-family,1237500.0
+Queens,WOODSIDE,Two-family,999000.0
+Staten Island,ANNADALE,One-family,800000.0
+Staten Island,ANNADALE,Three-family,990000.0
+Staten Island,ANNADALE,Two-family,975000.0
+Staten Island,ARDEN HEIGHTS,One-family,496000.0
+Staten Island,ARDEN HEIGHTS,Two-family,835000.0
+Staten Island,ARROCHAR,One-family,665000.0
+Staten Island,ARROCHAR,Three-family,843250.0
+Staten Island,ARROCHAR,Two-family,750000.0
+Staten Island,ARROCHAR-SHORE ACRES,One-family,680000.0
+Staten Island,ARROCHAR-SHORE ACRES,Two-family,630000.0
+Staten Island,BLOOMFIELD,One-family,813000.0
+Staten Island,BLOOMFIELD,Two-family,1400000.0
+Staten Island,BULLS HEAD,One-family,548837.0
+Staten Island,BULLS HEAD,Three-family,760000.0
+Staten Island,BULLS HEAD,Two-family,769000.0
+Staten Island,CASTLETON CORNERS,One-family,650000.0
+Staten Island,CASTLETON CORNERS,Three-family,695500.0
+Staten Island,CASTLETON CORNERS,Two-family,700000.0
+Staten Island,CLOVE LAKES,One-family,650000.0
+Staten Island,CLOVE LAKES,Two-family,710000.0
+Staten Island,CONCORD,One-family,462500.0
+Staten Island,CONCORD,Three-family,662500.0
+Staten Island,CONCORD,Two-family,609500.0
+Staten Island,CONCORD-FOX HILLS,One-family,495000.0
+Staten Island,CONCORD-FOX HILLS,Two-family,530000.0
+Staten Island,DONGAN HILLS,One-family,654000.0
+Staten Island,DONGAN HILLS,Three-family,560038.0
+Staten Island,DONGAN HILLS,Two-family,868000.0
+Staten Island,DONGAN HILLS-COLONY,One-family,886500.0
+Staten Island,DONGAN HILLS-COLONY,Three-family,958000.0
+Staten Island,DONGAN HILLS-COLONY,Two-family,810000.0
+Staten Island,DONGAN HILLS-OLD TOWN,One-family,534500.0
+Staten Island,DONGAN HILLS-OLD TOWN,Two-family,711500.0
+Staten Island,ELTINGVILLE,One-family,649900.0
+Staten Island,ELTINGVILLE,Three-family,950000.0
+Staten Island,ELTINGVILLE,Two-family,850000.0
+Staten Island,EMERSON HILL,One-family,1018950.0
+Staten Island,EMERSON HILL,Two-family,865000.0
+Staten Island,FRESH KILLS,One-family,588000.0
+Staten Island,FRESH KILLS,Two-family,2300000.0
+Staten Island,GRANT CITY,One-family,638000.0
+Staten Island,GRANT CITY,Three-family,695000.0
+Staten Island,GRANT CITY,Two-family,817500.0
+Staten Island,GRASMERE,One-family,680000.0
+Staten Island,GRASMERE,Three-family,812500.0
+Staten Island,GRASMERE,Two-family,812500.0
+Staten Island,GREAT KILLS,One-family,629000.0
+Staten Island,GREAT KILLS,Three-family,750000.0
+Staten Island,GREAT KILLS,Two-family,824500.0
+Staten Island,GREAT KILLS-BAY TERRACE,One-family,642450.0
+Staten Island,GREAT KILLS-BAY TERRACE,Two-family,850000.0
+Staten Island,GRYMES HILL,One-family,752500.0
+Staten Island,GRYMES HILL,Two-family,547000.0
+Staten Island,HUGUENOT,One-family,746000.0
+Staten Island,HUGUENOT,Two-family,999000.0
+Staten Island,LIVINGSTON,One-family,562500.0
+Staten Island,LIVINGSTON,Three-family,10000.0
+Staten Island,LIVINGSTON,Two-family,697499.5
+Staten Island,MANOR HEIGHTS,One-family,670000.0
+Staten Island,MANOR HEIGHTS,Two-family,824000.0
+Staten Island,MARINERS HARBOR,One-family,465000.0
+Staten Island,MARINERS HARBOR,Three-family,500000.0
+Staten Island,MARINERS HARBOR,Two-family,595750.0
+Staten Island,MIDLAND BEACH,One-family,589000.0
+Staten Island,MIDLAND BEACH,Three-family,1085000.0
+Staten Island,MIDLAND BEACH,Two-family,780000.0
+Staten Island,NEW BRIGHTON,One-family,519500.0
+Staten Island,NEW BRIGHTON,Three-family,687500.0
+Staten Island,NEW BRIGHTON,Two-family,550000.0
+Staten Island,NEW BRIGHTON-ST. GEORGE,One-family,1547500.0
+Staten Island,NEW BRIGHTON-ST. GEORGE,Two-family,967338.0
+Staten Island,NEW DORP,One-family,679000.0
+Staten Island,NEW DORP,Three-family,899000.0
+Staten Island,NEW DORP,Two-family,850000.0
+Staten Island,NEW DORP-BEACH,One-family,520000.0
+Staten Island,NEW DORP-BEACH,Two-family,782500.0
+Staten Island,NEW DORP-HEIGHTS,One-family,680000.0
+Staten Island,NEW DORP-HEIGHTS,Two-family,853750.0
+Staten Island,NEW SPRINGVILLE,One-family,680000.0
+Staten Island,NEW SPRINGVILLE,Three-family,613125.0
+Staten Island,NEW SPRINGVILLE,Two-family,850000.0
+Staten Island,OAKWOOD,One-family,680000.0
+Staten Island,OAKWOOD,Three-family,760000.0
+Staten Island,OAKWOOD,Two-family,900000.0
+Staten Island,OAKWOOD-BEACH,One-family,636500.0
+Staten Island,OAKWOOD-BEACH,Two-family,781000.0
+Staten Island,PLEASANT PLAINS,One-family,700000.0
+Staten Island,PLEASANT PLAINS,Two-family,1076500.0
+Staten Island,PORT IVORY,One-family,400000.0
+Staten Island,PORT IVORY,Two-family,477738.0
+Staten Island,PORT RICHMOND,One-family,490000.0
+Staten Island,PORT RICHMOND,Three-family,495000.0
+Staten Island,PORT RICHMOND,Two-family,550000.0
+Staten Island,PRINCES BAY,One-family,729500.0
+Staten Island,PRINCES BAY,Two-family,971250.0
+Staten Island,RICHMONDTOWN,One-family,800000.0
+Staten Island,RICHMONDTOWN,Two-family,880000.0
+Staten Island,RICHMONDTOWN-LIGHTHS HILL,One-family,995000.0
+Staten Island,RICHMONDTOWN-LIGHTHS HILL,Three-family,798000.0
+Staten Island,ROSEBANK,One-family,589000.0
+Staten Island,ROSEBANK,Three-family,898000.0
+Staten Island,ROSEBANK,Two-family,731570.0
+Staten Island,ROSSVILLE,One-family,579000.0
+Staten Island,ROSSVILLE,Two-family,902500.0
+Staten Island,ROSSVILLE-CHARLESTON,One-family,745000.0
+Staten Island,ROSSVILLE-CHARLESTON,Two-family,812500.0
+Staten Island,ROSSVILLE-PORT MOBIL,One-family,1999900.0
+Staten Island,ROSSVILLE-RICHMOND VALLEY,One-family,837500.0
+Staten Island,ROSSVILLE-RICHMOND VALLEY,Two-family,1288086.0
+Staten Island,SILVER LAKE,One-family,715000.0
+Staten Island,SILVER LAKE,Three-family,780000.0
+Staten Island,SILVER LAKE,Two-family,795094.0
+Staten Island,SOUTH BEACH,One-family,620000.0
+Staten Island,SOUTH BEACH,Three-family,798500.0
+Staten Island,SOUTH BEACH,Two-family,800000.0
+Staten Island,STAPLETON,One-family,423500.0
+Staten Island,STAPLETON,Three-family,600000.0
+Staten Island,STAPLETON,Two-family,565000.0
+Staten Island,STAPLETON-CLIFTON,One-family,562500.0
+Staten Island,STAPLETON-CLIFTON,Two-family,775000.0
+Staten Island,SUNNYSIDE,One-family,630000.0
+Staten Island,SUNNYSIDE,Three-family,785000.0
+Staten Island,SUNNYSIDE,Two-family,791500.0
+Staten Island,TODT HILL,One-family,1500000.0
+Staten Island,TODT HILL,Two-family,995000.0
+Staten Island,TOMPKINSVILLE,One-family,536500.0
+Staten Island,TOMPKINSVILLE,Three-family,662500.0
+Staten Island,TOMPKINSVILLE,Two-family,655000.0
+Staten Island,TOTTENVILLE,One-family,655000.0
+Staten Island,TOTTENVILLE,Three-family,682500.0
+Staten Island,TOTTENVILLE,Two-family,960000.0
+Staten Island,TRAVIS,One-family,576000.0
+Staten Island,TRAVIS,Three-family,703860.0
+Staten Island,TRAVIS,Two-family,782500.0
+Staten Island,WEST NEW BRIGHTON,One-family,550250.0
+Staten Island,WEST NEW BRIGHTON,Three-family,525000.0
+Staten Island,WEST NEW BRIGHTON,Two-family,603500.0
+Staten Island,WESTERLEIGH,One-family,625000.0
+Staten Island,WESTERLEIGH,Three-family,632500.0
+Staten Island,WESTERLEIGH,Two-family,828750.0
+Staten Island,WILLOWBROOK,One-family,660000.0
+Staten Island,WILLOWBROOK,Three-family,738000.0
+Staten Island,WILLOWBROOK,Two-family,835000.0
+Staten Island,WOODROW,One-family,659500.0
+Staten Island,WOODROW,Three-family,665000.0
+Staten Island,WOODROW,Two-family,798000.0

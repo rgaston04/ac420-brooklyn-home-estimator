@@ -1,0 +1,16 @@
+borough,home_type,median_price
+Bronx,One-family,590000.0
+Bronx,Three-family,860000.0
+Bronx,Two-family,726000.0
+Brooklyn,One-family,840000.0
+Brooklyn,Three-family,1350000.0
+Brooklyn,Two-family,1083000.0
+Manhattan,One-family,6750000.0
+Manhattan,Three-family,2694500.0
+Manhattan,Two-family,4200000.0
+Queens,One-family,750000.0
+Queens,Three-family,1180000.0
+Queens,Two-family,900000.0
+Staten Island,One-family,620000.0
+Staten Island,Three-family,700000.0
+Staten Island,Two-family,795000.0
